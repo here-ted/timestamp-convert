@@ -1,0 +1,47 @@
+{
+    "$schema": "https://www.raycast.com/schemas/extension.json",
+    "name": "timestamp-converter",
+    "title": "Timestamp Converter",
+    "description": "Convert dates to timestamps and vice versa",
+    "icon": "assets/command-icon.png",
+    "author": "flynn",
+    "categories": [
+        "Productivity",
+        "Developer Tools"
+    ],
+    "license": "MIT",
+    "commands": [
+        {
+            "name": "time",
+            "title": "Timestamp Converter",
+            "subtitle": "Convert dates and timestamps",
+            "description": "Convert dates to timestamps and vice versa",
+            "mode": "view",
+            "icon": "assets/command-icon.png"
+        }
+    ],
+    "dependencies": {
+        "@raycast/api": "^1.93.0",
+        "@raycast/utils": "^1.19.0",
+        "date-fns": "^4.1.0"
+    },
+    "overrides": {
+        "@types/react": "18.2.79"
+    },
+    "devDependencies": {
+        "@raycast/eslint-config": "^1.0.11",
+        "@types/node": "^22.10.7",
+        "@types/react": "18.2.79",
+        "eslint": "^8.57.1",
+        "prettier": "^3.4.2",
+        "typescript": "^5.7.3"
+    },
+    "scripts": {
+        "build": "ray build -e dist",
+        "dev": "ray develop",
+        "fix-lint": "ray lint --fix",
+        "lint": "ray lint",
+        "prepublishOnly": "echo \"\\n\\nIt seems like you are trying to publish the Raycast extension to npm.\\n\\nIf you did intend to publish it to npm, remove the \\\"prepublishOnly\\\" script and rerun \\\"npm publish\\\" again.\\nIf you wanted to publish it to the Raycast Store instead, use \\\"npm run publish\\\" instead.\\n\\n\" && exit 1",
+        "publish": "npx @raycast/api@latest publish"
+    }
+}
