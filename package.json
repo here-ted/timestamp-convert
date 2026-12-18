@@ -3,8 +3,12 @@
     "name": "timestamp-converter",
     "title": "Timestamp Converter",
     "description": "Convert dates to timestamps and vice versa",
-    "icon": "assets/command-icon.png",
+    "icon": "command-icon.png",
     "author": "flynn",
+    "platforms": [
+        "macOS",
+        "Windows"
+    ],
     "categories": [
         "Productivity",
         "Developer Tools"
@@ -17,27 +21,24 @@
             "subtitle": "Convert dates and timestamps",
             "description": "Convert dates to timestamps and vice versa",
             "mode": "view",
-            "icon": "assets/command-icon.png"
+            "icon": "command-icon.png"
         }
     ],
     "dependencies": {
-        "@raycast/api": "^1.93.0",
-        "@raycast/utils": "^1.19.0",
-        "date-fns": "^4.1.0"
-    },
-    "overrides": {
-        "@types/react": "18.2.79"
+        "@raycast/api": "^2.17.1",
+        "@raycast/utils": "^2.3.3",
+        "date-fns": "^4.4.0"
     },
     "devDependencies": {
-        "@raycast/eslint-config": "^1.0.11",
-        "@types/node": "^22.10.7",
-        "@types/react": "18.2.79",
-        "eslint": "^8.57.1",
-        "prettier": "^3.4.2",
-        "typescript": "^5.7.3"
+        "@raycast/eslint-config": "^2.2.0",
+        "@types/node": "26.6.5",
+        "@types/react": "19.3.0",
+        "eslint": "^10.17.0",
+        "prettier": "^3.10.3",
+        "typescript": "~6.0.3"
     },
     "scripts": {
-        "build": "ray build -e dist",
+        "build": "ray build -e dist -o dist",
         "dev": "ray develop",
         "fix-lint": "ray lint --fix",
         "lint": "ray lint",

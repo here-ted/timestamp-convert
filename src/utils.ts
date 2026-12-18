@@ -101,14 +101,14 @@ const generateDateResults = (date: Date): DateResult[] => {
 
   return [
     {
-      title: nowTimestamp,
-      subtitle: formatDate(date),
-      value: nowTimestamp,
-    },
-    {
       title: startTimestamp,
       subtitle: formatDate(startOfDayDate),
       value: startTimestamp,
+    },
+    {
+      title: nowTimestamp,
+      subtitle: formatDate(date),
+      value: nowTimestamp,
     },
     {
       title: endTimestamp,
